@@ -1,0 +1,175 @@
+﻿.body-content {
+    margin-top: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.dl-horizontal dt {
+    white-space: normal;
+}
+
+.cardcontainer {
+    display: flex;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+    .cardcontainer aside {
+        width: 250px;
+        background: #f5f5f5;
+        padding: 20px;
+        border-radius: 5px;
+    }
+
+        .cardcontainer aside label {
+            display: block;
+            font-weight: bold;
+            margin: 15px 0 5px 0;
+        }
+
+        .cardcontainer aside select,
+        .cardcontainer aside input[type="text"] {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .cardcontainer aside input[type="submit"] {
+            width: 100%;
+            background: #007bff;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+            .cardcontainer aside input[type="submit"]:hover {
+                background: #0056b3;
+            }
+
+    .cardcontainer main {
+        flex: 1;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+.card {
+    width: 200px;
+    background: white;
+    border-radius: 5px;
+    padding: 15px;
+    text-decoration: none;
+    color: black;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+    .card:hover {
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        transform: translateY(-3px);
+    }
+
+    .card.meat {
+        background: #ffe6e6;
+        border-top: 4px solid #ff4d4d;
+    }
+
+    .card.vegetables {
+        background: #e6ffe6;
+        border-top: 4px solid #33cc33;
+    }
+
+    .card.soup {
+        background: #e6f2ff;
+        border-top: 4px solid #3399ff;
+    }
+
+    .card .title {
+        font-weight: bold;
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .card div:nth-child(2) {
+        color: #ff3333;
+        font-weight: bold;
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .card img {
+        width: 100%;
+        height: 120px;
+        object-fit: contain;
+    }
+
+.detailscontainer {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.details {
+    flex: 1;
+}
+
+    .details h2 {
+        margin-bottom: 20px;
+    }
+
+.field-group {
+    margin-bottom: 15px;
+}
+
+.field-label {
+    font-weight: bold;
+    color: #666;
+}
+
+.field-value {
+    display: block;
+    margin-top: 5px;
+}
+
+.price-value {
+    color: #ff3333;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.image {
+    width: 300px;
+}
+
+    .image img {
+        width: 100%;
+        max-height: 300px;
+        object-fit: contain;
+    }
+
+.details a {
+    display: inline-block;
+    margin-right: 10px;
+    margin-top: 20px;
+    color: #007bff;
+    text-decoration: none;
+    padding: 8px 15px;
+    border: 1px solid #007bff;
+    border-radius: 4px;
+}
+
+    .details a:hover {
+        background: #007bff;
+        color: white;
+    }
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    color: #666;
+    border-top: 1px solid #eee;
+}
